@@ -1,0 +1,58 @@
+{
+  "players": [
+    "Adriana",
+    "Queltholas",
+    "Henna",
+    "Tito",
+    "Patrick",
+    "Da",
+    "Page",
+    "RoweLacye",
+    "Tyler",
+    "Barrakuda",
+    "Viio",
+    "MadMaxa",
+    "Flynn",
+    "Lyvi",
+    "Pzy",
+    "MegaMan",
+    "Rapiere",
+    "Dimas",
+    "Derbedeu",
+    "Bendorian",
+    "Regina",
+    "BeardMaxie",
+    "McClain",
+    "Kevinh97",
+    "Farley",
+    "EvilEva",
+    "Moore",
+    "Zikor",
+    "Clayton"
+  ],
+  "itemTypes": {
+    "awakening": {
+      "index": 0,
+      "history": []
+    },
+    "chaos_crystal": {
+      "index": 0,
+      "history": []
+    },
+    "feather_of_condor": {
+      "index": 0,
+      "history": []
+    },
+    "flame_of_condor": {
+      "index": 0,
+      "history": []
+    },
+    "warsoul": {
+      "index": 0,
+      "history": []
+    }
+  },
+  "currentRound": {
+    "name": ""
+  }
+}
